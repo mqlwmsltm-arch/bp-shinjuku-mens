@@ -287,7 +287,9 @@
  .gap-8 { gap: 8px; }
  .mt-16 { margin-top: 16px; }
  .flex { display: flex; align-items: center; }
- </style>
+ 
+main table{width:100%;border-collapse:collapse;text-align:left;word-break:keep-all}main th,main td{padding:.6em;border-bottom:1px solid #d6d6d6}#all-posts li{margin-block:.75rem}main section a,#all-posts a{color:#8a3400;text-decoration:underline;text-underline-offset:.25em}#all-posts summary{cursor:pointer}#all-posts{scroll-margin-top:6rem}a:focus-visible,summary:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+</style>
 <meta property="og:image" content="https://mens-esthe.space/assets/interior__about__shinjuku-mens__1024x1024__0b3a5c8ce916c9a8.png">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <style data-post-index-reader-style="true">
@@ -306,20 +308,20 @@ nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inlin
  <nav class="nav-desktop" aria-label="주요 메뉴">
  <ul>
  <li><a href="/">홈</a></li>
- <li><a href="#all-posts">게시물 전체 목록</a></li>
+ <li><a href="#all-posts">상황별 예약 글</a></li>
  <li><a href="#reservation-checklist">예약 확인</a></li>
  <li><a href="/about.html">사이트 안내</a></li>
  </ul>
  </nav>
  <!-- hamburger -->
- <button class="hamburger" id="hamburgerBtn" aria-label="메뉴 열기">
+ <button class="hamburger" id="hamburgerBtn" aria-label="메뉴 열기" aria-controls="mobileMenu"><span></span><span></span><span></span>
  
  </button>
  </div>
  <!-- mobile menu -->
  <div class="container mobile-menu" id="mobileMenu">
  <a href="/">홈</a>
- <a href="#all-posts">게시물 전체 목록</a>
+ <a href="#all-posts">상황별 예약 글</a>
  <a href="#reservation-checklist">예약 확인</a>
  <a href="/about.html">사이트 안내</a>
  </div>
@@ -334,29 +336,29 @@ nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inlin
  <h1>마포 단체 가라오케 예약 준비: 인원·시간·포함 항목 확인</h1>
  <p class="text-accent">“일행이 한 방에 앉을 수 있나요?” 다음에는 “그 방이 예약한 시간 내내 저희 방인가요?”도 물어보세요.</p>
  <p>먼저 방문 날짜와 시간, 참석 인원, 필요한 룸 구성과 모임 방식을 정하세요. 이어서 이용 가능 여부, 이용료에 포함된 항목과 별도 비용, 취소·변경 조건을 예약처에 확인합니다. 소개 문구나 오래된 후기만으로 현재 예약 가능 여부와 비용을 확정할 수는 없습니다.</p>
-<nav aria-label="마포 단체 예약 관련 글"><ul><li><a href="posts/major_compare-003-1u4gkbr.html">인원·일정·비용을 후보별로 비교하는 방법</a></li><li><a href="posts/myth-followup-7-007-a2931b.html">룸과 장비 확인 순서</a></li><li><a href="#all-posts">글 목록</a></li></ul></nav>
+<nav aria-label="마포 단체 예약 관련 글"><ul><li><a href="posts/major_compare-003-1u4gkbr.html">인원·일정·비용을 후보별로 비교하는 방법</a></li><li><a href="posts/myth-followup-7-007-a2931b.html">룸과 장비 확인 순서</a></li><li><a href="#all-posts">상황별 예약 글</a></li></ul></nav>
  
  <p class="hero-sub">뒤늦게 오는 분에게는 가게 이름과 건물 입구, 예약자 이름을 함께 보내세요.</p>
  </div>
  <div class="hero-visual">
- <span>🎤🎉</span>
+ <span><svg viewBox="0 0 76 76" width="102" height="102" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="4"><circle cx="48" cy="24" r="17"/><path d="M33 34 9 61l6 6 27-26M36 12l24 24"/></svg></span>
  </div>
  </div>
  </div>
  </section>
 <section><div class="container">
-<h2 id="reservation-checklist">예약 담당자에게 그대로 읽어 줄 질문</h2>
+<h2 id="reservation-checklist">예약 담당자에게 무엇을 물어볼까요?</h2>
 <p>“[요일] 저녁 [시각]에 [인원]명이 한 방을 쓰려고 해요. 먼저 [먼저 올 인원]명이 들어가면 이용 시간은 언제부터 계산하나요? 나중에 도착할 일행까지 포함해 방값과 최소 주문 금액을 따로 알려 주세요.”</p>
-<p>답을 받으면 일행에게 알려 줄 시간은 두 가지예요. 모일 시각과 방을 비워야 하는 시각입니다. 시작 시각이 달라졌다면 끝나는 시각까지 바뀌었는지 확인하세요.</p>
+<p>답을 받으면 일행에게 알려 줄 시간은 두 가지예요. 모일 시각과 방을 비워야 하는 시각입니다. 시작 시각이 달라졌다면 끝나는 시각까지 바뀌었는지 확인하세요. <a href="posts/qa-followup-6-006-a2931b.html">견적에서 빠진 항목도 확인하세요.</a></p>
 </div></section>
 <section><div class="container">
-<h2>합정과 마곡 사이에서 장소를 고른다면</h2>
+<h2>합정과 마곡 중 어디에서 모일까요?</h2>
 <div class="card-grid">
 <div class="card"><h3>마포·합정에서 걸어오는 일행</h3><p>약속 장소를 역으로 정할지 건물 앞으로 정할지 먼저 정하세요. 입구가 큰길 쪽인지 골목 쪽인지 물어보면 일행이 다른 출입구에서 기다리는 일을 줄일 수 있어요.</p></div>
 <div class="card"><h3>마곡으로 차를 가져오는 일행</h3><p>주차장 입구 주소가 매장 주소와 같은지, 여러 대도 주차 확인을 받을 수 있는지 물어보세요. 차를 두고 귀가할 분이 있다면 출차 가능 시간도 확인하세요.</p></div>
 <div class="card"><h3>강서 여러 곳에서 출발할 때</h3><p>가장 늦게 도착할 분이 건물에 들어서는 시각을 기준으로 잡아 보세요. 미리 도착한 인원이 기다려야 한다면 입실 전 대기 공간이 있는지가 또 하나의 기준입니다.</p></div>
 </div></div></section>
-<section><div class="container"><h2>예약을 바꾸기 전에는</h2><p>처음에 받은 답을 다시 보세요. 인원이 바뀌어도 예약한 방을 그대로 쓸 수 있는지, 다른 방으로 옮기면 최소 주문 금액까지 달라지는지 확인한 뒤 결정을 알려 주세요.</p></div></section>
+<section><div class="container"><h2>인원이 바뀌면 방과 총액도 달라질까요?</h2><p>처음에 받은 답을 다시 보세요. 인원이 바뀌어도 예약한 방을 그대로 쓸 수 있는지, 다른 방으로 옮기면 최소 주문 금액까지 달라지는지 확인한 뒤 결정을 알려 주세요.</p><table><thead><tr><th>바뀐 조건</th><th>다시 확인할 항목</th></tr></thead><tbody><tr><td>참석 인원</td><td><a href="posts/qa-002-1ny8df.html">방과 총액이 함께 바뀌나요?</a></td></tr><tr><td>합류 시각</td><td><a href="posts/qa-004-e0y998.html">식사 뒤부터 방 이용 시간을 계산하나요?</a></td></tr></tbody></table></div></section>
 </main>
 
 <!-- FIXED BOTTOM CTA BAR -->
@@ -457,34 +459,16 @@ nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inlin
 
 
 
-<section id="all-posts" aria-label="글 목록" style="padding:40px 20px;border-top:1px solid rgba(128,128,128,.18);border-bottom:1px solid rgba(128,128,128,.18)"><details><summary>이전 글 제목 모두 보기</summary>
- <div class="container"><h2>글 목록</h2><p>이전에 발행한 글은 작성 당시의 조건을 다룹니다.</p><ul><li><a href="posts/field_note-001-u97q9o.html">홍대 셔츠룸 사장님이 숨기는 원가계산서, 제가 먼저 읽었습니다</a></li>
-<li><a href="posts/field_note-002-yyanon.html">마포 럭셔리 단체 가라오케 VIP 모임의 품격 있는 예약 전략</a></li>
-<li><a href="posts/field_note-004-a2931b.html">마포 럭셔리 단체 가라오케 예약 가이드 | 분위기와 흐름 정리</a></li>
-<li><a href="posts/field_note-followup-6-006-u97q9o.html">원본 파일의 버전과 수정 사항을 비교하는 방법</a></li>
-<li><a href="posts/field_note-followup-7-007-yyanon.html">마포 럭셔리 단체 가라오케 예약, 알아두면 좋은 절차와 기준</a></li>
-<li><a href="posts/guide-001-yyanon.html">편집자가 잘라낸 숨은 컷, 마포 VIP 라운지 준비는 이대로 끝내기</a></li>
-<li><a href="posts/guide-001.html">마포 럭셔리 단체 가라오케 예약 가이드와 이용 노하우</a></li>
-<li><a href="posts/guide-002.html">마포 럭셔리 단체 가라오케 예약 가이드와 매너</a></li>
-<li><a href="posts/guide-003-a2931b.html">보이지 않는 레이어의 진실</a></li>
-<li><a href="posts/guide-003-frw15a.html">마포 럭셔리 단체 가라오케를 처음 예약할 때 알아두면 좋은 것들</a></li>
-<li><a href="posts/guide-003-zg4bwr.html">일류 샵에서 통하는 신뢰 연쇄와 오프라인 네트워크의 비밀</a></li>
-<li><a href="posts/guide-followup-6-006-yyanon.html">세탁소 장부를 떠올리며 읽는 단체 모임 견적의 빠진 항목</a></li>
-<li><a href="posts/major_compare-003-yyanon.html">마포 럭셔리 단체 가라오케 예약 시 데이터 흔적, 프리즘 프로젝트 7 장이 말하는 진실</a></li>
-<li><a href="posts/major_compare-003.html">마포 럭셔리 단체 가라오케 룸 선택 시 눈치 보는 법, 아식스 14OG 인솔 로고 오류 코드까지</a></li>
-<li><a href="posts/major_compare-005-a2931b.html">스니커즈 커스텀과 고급스러운 공간의 완성도</a></li>
-<li><a href="posts/major_compare-followup-7-007-u97q9o.html">보안 필터링과 정보 수집의 기본 틀</a></li>
+<section id="all-posts" aria-label="글 목록" style="padding:40px 20px;border-top:1px solid rgba(128,128,128,.18);border-bottom:1px solid rgba(128,128,128,.18)"><div class="container"><h2>예약 상황에 맞는 글을 찾아보세요</h2>
+<ul>
+<li>인원이 줄었다면 <a href="posts/qa-002-1ny8df.html">10명에서 6명으로 바뀌었을 때 방과 총액을 다시 묻는 법</a></li>
+<li>견적을 받았다면 <a href="posts/qa-followup-6-006-a2931b.html">예약금 보내기 전 빠진 항목 확인</a></li>
+<li>식사 뒤에 이동한다면 <a href="posts/qa-004-e0y998.html">식당을 나오는 시각과 방 이용 시작 시각 맞추기</a></li>
+<li>방을 비교 중이라면 <a href="posts/guide-004-2k7m96.html">좌석 배치와 중간 합류 비용 비교</a></li>
 <li><a href="posts/myth-002-1633fnu.html">럭셔리 패키지보다 중요한 서로의 편한 지출선</a></li>
-<li><a href="posts/myth-002-1wnjaxz.html">단체 모임, 왜 마포 쪽이 꼽히나</a></li>
-<li><a href="posts/myth-002-a2931b.html">마포 럭셔리 단체 가라오케 예약 완벽 가이드 | 브로의 경험담</a></li>
-<li><a href="posts/myth-004-u97q9o.html">영화와 셔츠룸의 디테일</a></li>
-<li><a href="posts/myth-005-yyanon.html">고단가는 곧 고수익이 아니다</a></li>
-<li><a href="posts/qa-001-a2931b.html">마포 VIP 단체 가라오케 예약 가이드와 비즈니스 모임 성공 팁</a></li>
-<li><a href="posts/qa-001-b9wl8v.html">실제와 다른 광고의 함정</a></li>
-<li><a href="posts/qa-001-fgzwmh.html">마포 럭셔리 단체 가라오케 VIP 모임 완벽 준비 가이드</a></li>
-<li><a href="posts/qa-003-u97q9o.html">마포 럭셔리 단체 가라오케 예약 가이드 | 절차와 준비사항 안내</a></li>
-<li><a href="posts/qa-004-yyanon.html">검색 엔진 최적화가 중요한 이유</a></li></ul></div>
-</details></section>
+</ul>
+<details><summary>이전 글 제목 보기</summary><p>이전에 발행한 글은 작성 당시의 조건을 다룹니다.</p><ul><li><a href="posts/major_compare-followup-7-007-u97q9o.html">보안 필터링과 정보 수집의 기본 틀</a></li>
+<li><a href="posts/qa-001-b9wl8v.html">실제와 다른 광고의 함정</a></li></ul></details></div></section>
 <footer>
  <div class="container footer-inner">
  <span>© 2024 마포가이드. All rights reserved.</span>
