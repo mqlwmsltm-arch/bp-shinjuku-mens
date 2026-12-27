@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>보안 필터링과 정보 수집의 기본 틀</title>
-<meta name="description" content="브로, 그날 USB에 꽂힌 원본 파일과 언론이 내놓은 글 사이엔 보이지 않는 틈새가 있었어. PRISM-ARCH-V2.1 버전으로 기록된 7 번 슬라이드에서 언론은 핵심 변수 하나를 생략했지.">
+  <title>마포 단체 가라오케, 공개 요금표와 예약 견적이 다를 때</title>
+<meta name="description" content="마포 단체 가라오케의 공개 요금표와 예약 견적에서 방값, 할인 조건, 예약금과 추가 주문을 비교하고 일행에게 공유할 내용을 정리합니다.">
   <link rel="canonical" href="https://mens-esthe.space/posts/major_compare-followup-7-007-u97q9o.html">
   <style>
     body { font-family: sans-serif; line-height: 1.8; max-width: 800px; margin: 40px auto; padding: 0 20px; color: #333; }
@@ -14,7 +14,8 @@
     p { margin: 0 0 1em; }
     a { color: #3182ce; text-decoration: none; }
     a:hover { text-decoration: underline; }
-  </style>
+  body{word-break:keep-all;overflow-wrap:anywhere}header{display:flex;align-items:baseline;gap:.55rem;flex-wrap:wrap}a{color:#155a91;text-decoration:underline;text-underline-offset:.25em}a:focus-visible{outline:3px solid currentColor;outline-offset:4px}h1{line-height:1.35;text-wrap:balance;font-size:clamp(1.75rem,4vw,2.25rem)}blockquote{margin:1rem 0;padding:1rem;background:#faf7ee;border-inline-start:3px solid #155a91}
+</style>
   <meta property="og:url" content="https://mens-esthe.space/posts/major_compare-followup-7-007-u97q9o.html">
 <style data-post-index-reader-style="true">
 div[data-post-index-navigation="true"] { display:block !important; visibility:visible !important; position:fixed; right:16px; bottom:16px; z-index:1001; max-width:calc(100% - 32px); padding:0; text-align:right; }
@@ -22,8 +23,8 @@ div[data-post-index-navigation="true"] a { display:inline-flex !important; visib
 nav.pager, nav.post-pager, nav[data-site-documents="true"] { display:flex !important; visibility:visible !important; flex-wrap:wrap; gap:12px; padding:16px 0; }
 nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:6px 10px; color:inherit; }
 :where(main, article, .content) :where(img), :where(body) > :where(img) { max-width:100%; height:auto; }
-</style>  <meta property="og:title" content="보안 필터링과 정보 수집의 기본 틀">
-  <meta property="og:description" content="브로, 그날 USB에 꽂힌 원본 파일과 언론이 내놓은 글 사이엔 보이지 않는 틈새가 있었어. PRISM-ARCH-V2.1 버전으로 기록된 7 번 슬라이드에서 언론은 핵심 변수 하나를 생략했지.">
+</style>  <meta property="og:title" content="마포 단체 가라오케, 공개 요금표와 예약 견적이 다를 때">
+  <meta property="og:description" content="마포 단체 가라오케의 공개 요금표와 예약 견적에서 방값, 할인 조건, 예약금과 추가 주문을 비교하고 일행에게 공유할 내용을 정리합니다.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://mens-esthe.space/assets/interior__about__shinjuku-mens__1024x1024__0b3a5c8ce916c9a8.png">
   <meta name="twitter:card" content="summary_large_image">
@@ -31,21 +32,41 @@ nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inlin
 <body>
   <header>
     <a href="../index.html">← 목록으로 돌아가기</a>
-  </header>
+   · <a href="/posts/qa-followup-6-006-a2931b.html">예약 전 체크리스트</a></header>
   <main>
-    <h1>보안 필터링과 정보 수집의 기본 틀</h1>
+    <h1>마포 단체 가라오케, 공개 요금표와 예약 견적이 다를 때</h1>
     <article>
-      
-<p>브로, 그날 USB에 꽂힌 원본 파일과 언론이 내놓은 글 사이엔 보이지 않는 틈새가 있었어. <code>PRISM-ARCH-V2.1</code> 버전으로 기록된 7 번 슬라이드에서 언론은 핵심 변수 하나를 생략했지. 2014 년 기밀 해제 당시, 이 문서에는 <code>ERR_CODE: 0x7F</code> 라는 에러 로그가 붙었는데 일반 보고서엔 들어가지 않아.</p>
-<p>문제를 풀려면 데이터의 계층 구조를 봐야 해. 마치 셔츠 사이즈를 재는 게 옷차림의 기초라면, 보안 필터링이 정보 수집의 기본 틀이야. 당시 내부 소스인 <code>Project-Alpha</code> 는 2013 년 버전에서 메타데이터 압축을 위해 특정 필드를 비활성화했어. 이 부분을 놓치면 실제 대역폭과 공개본 간 편차가 30% 이상 나빠져서 분석 결과가 뒤틀려.</p>
-<p>마포 근처 럭셔리 가라오케 예약 시스템을 예로 들자면, 외부엔 보이는 기본 요금 구조와 실제 할인 정책 사이에도 숨은 변수가 있을 거야. <code>마포 셔츠룸 가성비 견적 비교센터</code>에서 본 것처럼 겉치레보다 핵심 수치를 따져본다. 그 데이터는 <code>https://support.google.com/</code> 에서 확인된 로그 패턴과 일치해.</p>
-<p>결론적으로, 7 번 슬라이드가 왜 중요하냐 하면 그것은 필터링된 진실과 원본의 갭을 보여주었기 때문이지. 브로는 항상 겉면보다 밑바닥 데이터를 먼저 읽어야 해. 그다음에야 진짜 가치가 보이는 거니까.</p>
-<p><a href="https://mapo-shirts-quote.shop/" target="_blank" rel="noopener noreferrer">마포 셔츠룸 가성비 견적 비교센터</a></p>
-    </article>
+<p>브로, 공개된 기본 요금표하고 예약 담당자가 보낸 견적을 비교할 땐 <strong>빠진 칸이 정말 무료라는 뜻인지</strong>부터 물어봐. 금액이 안 보이는 것과 내지 않아도 되는 건 다르잖아.</p>
+<h2>받은 안내부터 한 줄로 옮겨 봐</h2>
+<p>마포에서 럭셔리 가라오케를 예약할 때를 예로 들자. 홈페이지에는 방 이용료만 있고, 담당자가 보내 준 문자에는 음료를 포함한 총액이 적혀 있어. 일행에게 보내기 전에 이 둘이 같은 방과 같은 시간의 이야기인지 먼저 확인해.</p>
+<p>사진으로 받은 안내문에 기본 요금만 보인다면 전체 표를 요청해 봐. 표 아래쪽에 최소 주문이나 변경 조건이 적혀 있을 수도 있어. 캡처에 안 나오는 항목을 추측하면 견적만 더 헷갈려.</p>
+<h2>어떤 정보가 빠졌는지 확인하는 순서</h2>
+<ol>
+<li>공개 요금표에서 해당 방의 이름, 이용 시간, 함께 앉을 수 있는 인원을 찾아. 받은 견적에도 같은 조건이 적혀 있는지 봐.</li>
+<li>할인이 있다면 적용할 날짜와 인원, 결제 방법을 확인해. 금요일 저녁에 가는데 평일 낮 조건을 적용하진 않았는지 살펴봐.</li>
+<li>예약금이 총액에 들어 있는지, 나중에 따로 돌려받는지 물어봐. 일행이 낼 돈을 나눌 때는 먼저 낸 돈도 한 번만 반영해야 해.</li>
+</ol>
+<h2>단체 대화방에는 어디까지 올릴까?</h2>
+<p>받은 문자를 통째로 넘기면 다른 사람의 연락처나 개인 결제 정보가 같이 보일 수 있어. 예약 담당자와 확인한 방 이름, 입장 시각, 인원과 총액을 따로 옮겨 적어. 일행에게 필요한 정보만 골라 보내는 게 여기서 말하는 필터링이야.</p>
+<p>예를 들어 “여덟 명이 저녁 8시부터 10시까지 한 방을 쓰기로 했어. 음료 포함이고 연장료는 아직 확인 중이야”라고 적으면 돼. 원래 메시지와 비교해 확정된 내용과 아직 답이 없는 내용을 구별해 두는 거지.</p>
+<h2>같은 요금표를 다시 볼 때</h2>
+<p>다음날 담당자가 다른 방을 안내했다면 이전 답변에 새 방 이름만 덮어쓰지 마. 방이 바뀐 시각과 어떤 조건까지 다시 확인했는지 남겨야 나중에 어느 답변을 기준으로 예약했는지 알 수 있어.</p>
+<p>비슷한 가격 비교를 읽을 때도 상호와 업종은 따로 보자. <a href="https://mapo-shirts-quote.shop/" target="_blank" rel="noopener noreferrer">마포 셔츠룸 가성비 견적 비교센터</a>는 셔츠룸을 다룬 별도 자료야. 가라오케 견적은 해당 매장에 직접 확인해.</p><h2>문장을 나눠 읽으면 서로 다른 답이 보인다</h2>
+<p>예를 들어 공개 안내에 “대형 룸 두 시간, 음료 포함”이라고 쓰여 있다고 하자. 예약 문자가 “금요일 저녁 여덟 시, 여덟 명, 기본 음료 두 병”이라면 처음 문장에 없던 날짜와 수량을 확인한 셈이야. 그래도 추가 주문이 필요한지까지는 알 수 없어.</p>
+<p>반대로 문자에 “할인 적용”이라고만 적혀 있으면 어느 항목이 할인되는지 물어봐야 해. 방값만 줄어드는 경우와 기본 주문까지 줄어드는 경우가 다르거든. 할인된 총액을 알려 달라고 하고, 그 안에 들어 있는 항목도 같이 받아 둬.</p>
+<h3>처음 받았던 안내와 비교할 질문</h3>
+<table><thead><tr><th scope="col">안내에서 읽은 말</th><th scope="col">확인할 내용</th></tr></thead><tbody>
+<tr><td>단체 할인</td><td>몇 명 기준인지, 한 명이 빠져도 같은 금액인지</td></tr>
+<tr><td>이용 시간 두 시간</td><td>먼저 입장한 사람부터 시간을 재는지, 예약 시각부터인지</td></tr>
+<tr><td>예약금 포함</td><td>남은 결제액과 취소할 때 돌려받는 금액이 얼마인지</td></tr>
+</tbody></table>
+<p>받은 답이 모순되는 것 같다면 어느 쪽이 맞는지 따지기 전에 “홈페이지의 대형 룸과 지금 말씀하신 방이 같은 방인가요?”라고 물어봐. 두 방이 다르다면 표를 두 줄로 나누고, 같은 방이라면 지금 적용되는 조건을 다시 적어 두면 돼.</p>
+<p>일행 중 한 명이 늦는다고 하면 도착 전부터 이용료가 붙는지, 먼저 온 사람에게 열쇠를 줄 수 있는지까지 확인해. 정리한 답을 통화 내용과 다시 맞춰 봐야 홀에서 들은 얘기와 방에 들어간 뒤 이야기 사이에 차이가 생겨도 어디부터 물어볼지 알 수 있어.</p>
+</article>
       <nav class="post-pager" aria-label="글 이동">
-      <a class="post-pager__prev" href="major_compare-003-wzcr79.html">← 마포 단체 룸 예약, 돈 더 낸다고 좋은 자리 보장 안 됩니다</a>
+      <a class="post-pager__prev" href="major_compare-001-1sw3lzv.html">← 늦는 일행을 기다릴까, 모임부터 시작할까</a>
       <a class="post-pager__index" href="../posts.html">글 목록</a>
-      <a class="post-pager__next" href="myth-followup-7-007-a2931b.html">마포 단체 가라오케, 룸과 장비를 확인하는 순서 →</a>
+      <a class="post-pager__next" href="myth-002-1633fnu.html">럭셔리 패키지보다 중요한 서로의 편한 지출선 →</a>
     </nav>
     </main>
 </body>
